@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ceia de Natal na Medida | 40 receitas, cardápios e listas de compras por R$ 9,99</title>
+<meta name="description" content="40 receitas de Natal (20 salgadas e 20 doces), cardápios prontos e listas de compras para 6 a 20 pessoas. Guia digital em PDF por R$ 9,99, pagamento único.">
+<meta name="theme-color" content="#4a0b17">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Nunito+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bordo:#4a0b17;--bordo2:#6e1224;--verm:#b3121f;--ouro:#e2b865;--ouro2:#b8893a;--creme:#fff8ec;--verde:#1d4a37;--txt:#2b1a1a;
+--grad-ouro:linear-gradient(135deg,#f6dc9b,#d9a94c 45%,#a8772c);--serif:'Fraunces',Georgia,serif;--sans:'Nunito Sans',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font:400 17px/1.6 var(--sans);color:var(--txt);background:var(--creme);-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+.wrap{width:min(1100px,100% - 40px);margin-inline:auto}
+section{padding:64px 0}
+h1,h2,h3{font-family:var(--serif);line-height:1.12;font-weight:800}
+h2{font-size:clamp(1.9rem,5.5vw,3rem);margin-bottom:18px}
+.center{text-align:center}.lead{font-size:1.1rem;max-width:640px}.center .lead{margin-inline:auto}
+.btn{display:inline-block;background:var(--grad-ouro);color:#3a0a12;font:800 1.05rem/1.2 var(--sans);text-decoration:none;text-align:center;padding:20px 30px;border-radius:999px;box-shadow:0 8px 0 #7a5418,0 18px 30px rgba(0,0,0,.35);transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translateY(3px);box-shadow:0 5px 0 #7a5418,0 12px 22px rgba(0,0,0,.35)}
+.btn:focus-visible,summary:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.btn.big{font-size:1.2rem;padding:24px 36px}
+.micro{font-size:.9rem;opacity:.85;margin-top:14px}
+
+/* HERO */
+.hero{background:radial-gradient(ellipse at 70% 20%,#8a1730 0,var(--bordo) 60%);color:#fff;padding:36px 0 72px;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background-image:radial-gradient(circle,rgba(246,220,155,.55) 0 2px,transparent 3px),radial-gradient(circle,rgba(246,220,155,.3) 0 1.5px,transparent 2.5px);background-size:90px 90px,47px 47px;background-position:0 0,20px 30px;opacity:.5;animation:twinkle 4s ease-in-out infinite alternate}
+@keyframes twinkle{to{opacity:.2}}
+.hero .wrap{position:relative;display:grid;gap:36px;align-items:center}
+.brand{font:800 .95rem var(--serif);letter-spacing:.04em;color:var(--ouro);display:flex;align-items:center;gap:8px;margin-bottom:22px}
+.hero h1{font-size:clamp(2.2rem,8vw,3.9rem);margin-bottom:18px}
+.hero h1 span{background:var(--grad-ouro);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .lead{color:#f6e8e8;margin-bottom:22px}
+.chips{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:28px;list-style:none;padding:0}
+.chips li{border:1px solid rgba(226,184,101,.6);border-radius:14px;padding:10px 12px;font-weight:600;font-size:.95rem;background:rgba(0,0,0,.18)}
+.chips b{color:var(--ouro);font-family:var(--serif);font-size:1.3rem;display:block;line-height:1}
+.price-line{margin-bottom:16px;font-size:1rem}.price-line strong{font:800 2.4rem var(--serif);color:var(--ouro)}
+.covers{display:flex;justify-content:center;align-items:center;padding:10px 0 30px}
+.cover{width:44%;max-width:260px;aspect-ratio:2/3;border-radius:10px;background:rgba(255,255,255,.08) center/cover;box-shadow:0 30px 50px rgba(0,0,0,.55),0 0 0 2px rgba(226,184,101,.5)}
+.cover img{width:100%;height:100%;object-fit:contain;border-radius:10px}
+.cover.a{transform:rotate(-6deg) translateX(8%);z-index:1}.cover.b{transform:rotate(5deg) translateX(-8%) translateY(18px)}
+
+/* PROBLEMA */
+.problem{background:#fff}
+.pains{display:grid;gap:12px;margin:28px 0;list-style:none;padding:0}
+.pains li{display:flex;gap:14px;align-items:flex-start;background:var(--creme);border-left:5px solid var(--verm);padding:16px 18px;border-radius:12px;font-weight:600}
+.pains svg{flex:none;width:24px;height:24px;color:var(--verm);margin-top:2px}
+.closing{font:600 1.35rem/1.35 var(--serif);color:var(--bordo);max-width:700px}
+
+/* SOLUÇÃO */
+.products{display:grid;gap:24px;margin:34px 0}
+.card{background:#fff;border-radius:22px;padding:26px;box-shadow:0 14px 40px rgba(74,11,23,.14);border-top:6px solid var(--verm);display:grid;gap:18px;justify-items:center;text-align:center}
+.card.doce{border-top-color:var(--verde)}
+.card .cover{width:min(240px,70%);background:#f3e6d0;box-shadow:0 18px 30px rgba(0,0,0,.3);transform:none}
+.card h3{font-size:1.6rem;color:var(--bordo)}
+.extras{display:grid;gap:14px}
+.extra{background:var(--bordo);color:#fff;border-radius:18px;padding:22px}
+.extra h3{font-size:1.2rem;color:var(--ouro);margin-bottom:6px}
+
+/* BENEFÍCIOS */
+.benefits{background:var(--verde);color:#fff}
+.benefits h2{color:#fff}
+.ben-grid{display:grid;gap:16px;margin-top:30px}
+.ben{display:flex;gap:16px;align-items:center;background:rgba(255,255,255,.08);border:1px solid rgba(226,184,101,.45);padding:18px;border-radius:16px;font-weight:600}
+.ben svg{flex:none;width:34px;height:34px;color:var(--ouro)}
+
+/* OFERTA */
+.offer{background:radial-gradient(ellipse at 50% 0,#8a1730,var(--bordo) 70%);color:#fff}
+.offer-box{background:var(--creme);color:var(--txt);border-radius:28px;padding:34px 24px;max-width:620px;margin:30px auto 0;text-align:center;box-shadow:0 0 0 3px var(--ouro),0 30px 60px rgba(0,0,0,.5)}
+.offer-box ul{list-style:none;padding:0;text-align:left;margin:18px 0;display:grid;gap:8px}
+.offer-box li::before{content:"✓";color:var(--verde);font-weight:800;margin-right:10px}
+.price{font:800 clamp(4rem,18vw,6rem)/1 var(--serif);color:var(--verm)}
+.price small{font-size:.35em;vertical-align:top;margin-right:4px}
+.offer-note{max-width:560px;margin:22px auto 0;text-align:center;color:#f6e8e8}
+
+/* PASSOS */
+.steps{display:grid;gap:18px;margin-top:30px;counter-reset:s}
+.step{background:#fff;border-radius:18px;padding:24px 24px 24px 84px;position:relative;box-shadow:0 8px 24px rgba(74,11,23,.1)}
+.step::before{counter-increment:s;content:counter(s);position:absolute;left:20px;top:50%;translate:0 -50%;width:48px;height:48px;border-radius:50%;background:var(--grad-ouro);color:var(--bordo);font:800 1.5rem/48px var(--serif);text-align:center}
+.step b{font-family:var(--serif);font-size:1.15rem;color:var(--bordo)}
+
+/* GARANTIA */
+.safe{background:#fff}
+.safe-box{display:flex;gap:20px;align-items:flex-start;border:2px solid var(--ouro2);border-radius:20px;padding:26px;max-width:760px;margin:26px auto 0}
+.safe-box svg{flex:none;width:52px;height:52px;color:var(--verde)}
+
+/* FAQ */
+details{background:#fff;border-radius:14px;margin-bottom:12px;box-shadow:0 4px 14px rgba(74,11,23,.08)}
+summary{cursor:pointer;font-weight:800;padding:18px 20px;list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary::after{content:"+";color:var(--verm);font-size:1.5rem;line-height:1}
+details[open] summary::after{content:"–"}
+details p{padding:0 20px 18px}
+.faq{max-width:760px}
+
+/* CTA FINAL */
+.final{background:var(--bordo);color:#fff;text-align:center}
+.final h2{max-width:800px;margin-inline:auto}
+.final .price{color:var(--ouro);margin:18px 0}
+footer{background:#2a0610;color:#d9c3c3;font-size:.85rem;padding:36px 0 110px;text-align:center}
+footer p{max-width:720px;margin:6px auto}
+
+/* BARRA FIXA MOBILE */
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:50;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(42,6,16,.96);display:flex;gap:12px;align-items:center;justify-content:space-between;transform:translateY(110%);transition:transform .3s}
+.sticky.show{transform:none}
+.sticky span{color:#fff;font-weight:800;line-height:1.1;font-size:.9rem}.sticky span b{display:block;color:var(--ouro);font:800 1.5rem var(--serif)}
+.sticky .btn{padding:14px 20px;font-size:.95rem;box-shadow:0 4px 0 #7a5418}
+
+@media(min-width:800px){
+ section{padding:96px 0}
+ .hero .wrap{grid-template-columns:1.1fr .9fr}
+ .products{grid-template-columns:1fr 1fr}
+ .extras{grid-template-columns:repeat(3,1fr)}
+ .ben-grid{grid-template-columns:1fr 1fr 1fr}
+ .steps{grid-template-columns:repeat(3,1fr)}
+ .step{padding:84px 22px 24px;text-align:center}.step::before{left:50%;top:22px;translate:-50% 0}
+ .sticky{display:none}footer{padding-bottom:36px}
+ .pains{grid-template-columns:1fr 1fr}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+<symbol id="i-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 8v5M12 16.5v.5"/></symbol>
+<symbol id="i-book" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M8 7h7M8 11h5"/></symbol>
+<symbol id="i-cake" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 13h16v7H4zM4 16.5c2 1.5 4 1.5 5 0s3-1.5 4 0 3 1.5 5 0M12 13V9M12 6.5l.01 0"/></symbol>
+<symbol id="i-cart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h2l2.5 11h10L20 7H6"/><circle cx="9" cy="19" r="1.3"/><circle cx="17" cy="19" r="1.3"/></symbol>
+<symbol id="i-users" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.5 2.7-6 6-6s6 2.5 6 6M16 5a3 3 0 0 1 0 6M18 14c2 .7 3 2.8 3 6"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path d="m8 12.5 3 3 5-6"/></symbol>
+<symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></symbol>
+<symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4.5 6v5.5c0 4.5 3 8 7.5 9.5 4.5-1.5 7.5-5 7.5-9.5V6z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></symbol>
+<symbol id="i-star" viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 2.7 6.3 6.8.600-5.2 4.5 1.6 6.7L12 16.5 6.1 20.1l1.6-6.7L2.5 8.9l6.8-.6z"/></symbol>
+</defs>
+</svg>
+
+<!-- ============ HERO ============ -->
+<header class="hero">
+ <div class="wrap">
+  <div>
+   <div class="brand"><svg width="18" height="18"><use href="#i-star"/></svg> CEIA DE NATAL NA MEDIDA</div>
+   <h1>Prepare uma Ceia de Natal <span>Inesquecível</span> Sem Gastar Uma Fortuna!</h1>
+   <p class="lead">Tenha 40 receitas deliciosas, cardápios prontos e listas de compras para organizar sua ceia sem complicação, mesmo que você não tenha experiência na cozinha.</p>
+   <ul class="chips">
+    <li><b>20</b>receitas salgadas</li>
+    <li><b>20</b>receitas doces</li>
+    <li><b>+</b>cardápios e listas de compras</li>
+    <li><b>6 a 20</b>pessoas: planejamento</li>
+   </ul>
+   <p class="price-line">Por apenas <strong>R$ 9,99</strong></p>
+   <a class="btn big js-buy" data-pos="hero" href="https://pay.cakto.com.br/352a9ds_1360423">QUERO MINHA CEIA DE NATAL POR R$ 9,99</a>
+   <p class="micro">Acesso digital • Pagamento único • Sem mensalidade</p>
+  </div>
+  <div class="covers" id="hero-covers">
+   <div class="cover a"><img src="images/capa-salgadas.jpg" alt="Capa do guia 20 Receitas Salgadas de Natal" width="1024" height="1536" fetchpriority="high"></div>
+   <div class="cover b"><img src="images/capa-doces.jpg" alt="Capa do guia 20 Receitas Doces de Natal" width="1024" height="1536" fetchpriority="high"></div>
+  </div>
+ </div>
+</header>
+
+<!-- ============ PROBLEMA ============ -->
+<section class="problem">
+ <div class="wrap">
+  <h2>Todo Natal é a mesma correria?</h2>
+  <ul class="pains">
+   <li><svg><use href="#i-x"/></svg>Não sabe o que preparar para a ceia?</li>
+   <li><svg><use href="#i-x"/></svg>Fica perdido na hora de organizar as compras?</li>
+   <li><svg><use href="#i-x"/></svg>Tem medo de gastar demais no supermercado?</li>
+   <li><svg><use href="#i-x"/></svg>Quer surpreender a família com pratos deliciosos?</li>
+   <li><svg><use href="#i-x"/></svg>Não quer passar o dia inteiro na cozinha?</li>
+  </ul>
+  <p class="closing">Neste Natal, você pode deixar a improvisação de lado e ter tudo organizado antes mesmo de começar a cozinhar.</p>
+ </div>
+</section>
+
+<!-- ============ SOLUÇÃO ============ -->
+<section>
+ <div class="wrap center">
+  <h2>Conheça o Ceia de Natal na Medida!</h2>
+  <p class="lead">Dois guias completos em PDF para você montar uma ceia farta, bonita e organizada.</p>
+  <div class="products">
+   <article class="card">
+    <div class="cover"><img src="images/capa-salgadas.jpg" alt="Capa: 20 Receitas Salgadas de Natal" loading="lazy" width="1024" height="1536"></div>
+    <h3>20 Receitas Salgadas de Natal</h3>
+    <p>Pratos para compor o centro da sua mesa, com preparo explicado passo a passo.</p>
+   </article>
+   <article class="card doce">
+    <div class="cover"><img src="images/capa-doces.jpg" alt="Capa: 20 Receitas Doces de Natal" loading="lazy" width="1024" height="1536"></div>
+    <h3>20 Receitas Doces de Natal</h3>
+    <p>Sobremesas para completar a celebração e fechar a ceia com sabor.</p>
+   </article>
+  </div>
+  <div class="extras">
+   <div class="extra"><h3>Cardápios</h3><p>Sugestões para organizar o que servir na ceia.</p></div>
+   <div class="extra"><h3>Listas de compras</h3><p>Saiba o que comprar e vá ao mercado com foco.</p></div>
+   <div class="extra"><h3>Planejamento de 6 a 20 pessoas</h3><p>Adapte a ceia ao tamanho da sua família.</p></div>
+  </div>
+ </div>
+</section>
+
+<!-- ============ BENEFÍCIOS ============ -->
+<section class="benefits">
+ <div class="wrap center">
+  <h2>Mais organização, menos preocupação e muito mais sabor!</h2>
+  <div class="ben-grid">
+   <div class="ben"><svg><use href="#i-book"/></svg>Receitas explicadas passo a passo</div>
+   <div class="ben"><svg><use href="#i-cake"/></svg>Opções doces e salgadas</div>
+   <div class="ben"><svg><use href="#i-cart"/></svg>Organização da lista de compras</div>
+   <div class="ben"><svg><use href="#i-users"/></svg>Planejamento para diferentes tamanhos de família</div>
+   <div class="ben"><svg><use href="#i-check"/></svg>Mais facilidade para organizar a ceia</div>
+   <div class="ben"><svg><use href="#i-phone"/></svg>Material digital para consultar quando quiser</div>
+  </div>
+  <p style="margin-top:34px"><a class="btn js-buy" data-pos="beneficios" href="https://pay.cakto.com.br/352a9ds_1360423">QUERO MINHA CEIA POR R$ 9,99</a></p>
+ </div>
+</section>
+
+<!-- ============ OFERTA ============ -->
+<section class="offer" id="oferta">
+ <div class="wrap center">
+  <h2>Tudo isso por menos do que você imagina!</h2>
+  <div class="offer-box">
+   <h3>Ceia de Natal na Medida</h3>
+   <ul>
+    <li>20 receitas salgadas de Natal</li>
+    <li>20 receitas doces de Natal</li>
+    <li>Cardápios para organizar a ceia</li>
+    <li>Listas de compras</li>
+    <li>Planejamento para 6 a 20 pessoas</li>
+   </ul>
+   <div class="price"><small>R$</small>9,99</div>
+   <p><b>Pagamento único. Sem mensalidades.</b></p>
+   <p style="margin:12px 0 24px">Menos do que um lanche para ter a ceia inteira planejada: o que cozinhar, o que comprar e para quantas pessoas.</p>
+   <a class="btn big js-buy" data-pos="oferta" href="https://pay.cakto.com.br/352a9ds_1360423">SIM! QUERO ORGANIZAR MINHA CEIA</a>
+  </div>
+ </div>
+</section>
+
+<!-- ============ COMO FUNCIONA ============ -->
+<section>
+ <div class="wrap center">
+  <h2>Como funciona</h2>
+  <div class="steps">
+   <div class="step"><b>Clique e pague</b><br>Clique no botão e realize o pagamento.</div>
+   <div class="step"><b>Receba o acesso</b><br>Receba o material digital conforme a entrega configurada no checkout.</div>
+   <div class="step"><b>Organize sua ceia</b><br>Consulte suas receitas e organize sua ceia de Natal.</div>
+  </div>
+ </div>
+</section>
+
+<!-- ============ SEGURANÇA ============ -->
+<section class="safe">
+ <div class="wrap center">
+  <h2>Compra simples e segura</h2>
+  <div class="safe-box">
+   <svg><use href="#i-shield"/></svg>
+   <p style="text-align:left">O pagamento é feito na página oficial de checkout da Cakto. As condições de garantia e reembolso, quando houver, são as informadas no próprio checkout, antes de você finalizar a compra.</p>
+  </div>
+ </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section>
+ <div class="wrap faq">
+  <h2 class="center">Perguntas frequentes</h2>
+  <details><summary>O material é físico ou digital?</summary><p>É 100% digital, em formato PDF. Nada é enviado pelo correio.</p></details>
+  <details><summary>Como recebo meu material?</summary><p>Após a confirmação do pagamento, o acesso é liberado conforme as instruções exibidas no checkout.</p></details>
+  <details><summary>Posso acessar pelo celular?</summary><p>Sim. O PDF abre em celular, tablet e computador, e você consulta quando quiser.</p></details>
+  <details><summary>Preciso ter experiência na cozinha?</summary><p>Não. As receitas são explicadas passo a passo, para você acompanhar com tranquilidade.</p></details>
+  <details><summary>Quantas receitas estão incluídas?</summary><p>40 receitas: 20 salgadas e 20 doces.</p></details>
+  <details><summary>O pagamento é único?</summary><p>Sim. São R$ 9,99 em pagamento único, sem mensalidade.</p></details>
+  <details><summary>Para quantas pessoas são os cardápios?</summary><p>O planejamento atende de 6 a 20 pessoas.</p></details>
+ </div>
+</section>
+
+<!-- ============ CTA FINAL ============ -->
+<section class="final">
+ <div class="wrap">
+  <h2>Neste Natal, o melhor ingrediente é aproveitar cada momento com quem você ama!</h2>
+  <p class="lead" style="margin-inline:auto">Deixe a organização da ceia mais simples e tenha suas receitas, cardápios e listas de compras em um só lugar.</p>
+  <div class="price"><small>R$</small>9,99</div>
+  <a class="btn big js-buy" data-pos="final" href="https://pay.cakto.com.br/352a9ds_1360423">QUERO MEU GUIA DE NATAL AGORA!</a>
+  <p class="micro">Acesso digital • Pagamento único • Sem mensalidade</p>
+ </div>
+</section>
+
+<footer>
+ <div class="wrap">
+  <p><b>Ceia de Natal na Medida</b></p>
+  <p>Produto digital em formato PDF. Nenhum item físico será enviado.</p>
+  <p>Os resultados das receitas podem variar conforme ingredientes, utensílios e preparo.</p>
+  <p>Este site não é afiliado ao Facebook, Instagram ou Google. © <span id="ano"></span> Todos os direitos reservados.</p>
+ </div>
+</footer>
+
+<div class="sticky" id="sticky">
+ <span>Ceia de Natal na Medida<b>R$ 9,99</b></span>
+ <a class="btn js-buy" data-pos="barra-fixa" href="https://pay.cakto.com.br/352a9ds_1360423">QUERO MINHA CEIA</a>
+</div>
+
+<script>
+/* ========= CONFIGURAÇÃO DE RASTREAMENTO (preencha com seus IDs) ========= */
+const CONFIG = {
+  META_PIXEL_ID: "",   // ex.: "123456789012345"
+  GA4_ID: ""           // ex.: "G-XXXXXXXXXX"
+};
+const PRODUCT = {name:"Ceia de Natal na Medida", id:"ceia-natal-na-medida", value:9.99, currency:"BRL"};
+
+/* Meta Pixel */
+if(CONFIG.META_PIXEL_ID){
+ !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+ fbq('init',CONFIG.META_PIXEL_ID);fbq('track','PageView');
+}
+/* Google Analytics 4 */
+if(CONFIG.GA4_ID){
+ const g=document.createElement('script');g.async=true;g.src='https://www.googletagmanager.com/gtag/js?id='+CONFIG.GA4_ID;document.head.appendChild(g);
+ window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments)};gtag('js',new Date());gtag('config',CONFIG.GA4_ID);
+}
+const track=(fb,ga,params)=>{try{window.fbq&&fbq('track',fb,params)}catch(e){}try{window.gtag&&gtag('event',ga,params)}catch(e){}};
+const meta={content_name:PRODUCT.name,content_ids:[PRODUCT.id],content_type:'product',value:PRODUCT.value,currency:PRODUCT.currency};
+
+/* ViewContent após pequena interação de leitura (evita contar rejeição imediata) */
+let viewed=false;const view=()=>{if(viewed)return;viewed=true;track('ViewContent','view_item',meta)};
+setTimeout(view,3000);addEventListener('scroll',view,{once:true,passive:true});
+
+/* Cliques nos botões de compra → InitiateCheckout */
+document.querySelectorAll('.js-buy').forEach(a=>a.addEventListener('click',()=>{
+ track('InitiateCheckout','begin_checkout',meta);
+ try{window.gtag&&gtag('event','click_buy_button',{button_position:a.dataset.pos})}catch(e){}
+}));
+
+/* Barra fixa mobile: aparece após o botão do hero sair da tela e some no CTA final */
+const bar=document.getElementById('sticky'),heroBtn=document.querySelector('.hero .js-buy'),finalSec=document.querySelector('.final');
+let pastHero=false,onFinal=false;const upd=()=>bar.classList.toggle('show',pastHero&&!onFinal);
+new IntersectionObserver(([e])=>{pastHero=!e.isIntersecting&&e.boundingClientRect.top<0;upd()}).observe(heroBtn);
+new IntersectionObserver(([e])=>{onFinal=e.isIntersecting;upd()}).observe(finalSec);
+document.getElementById('ano').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
